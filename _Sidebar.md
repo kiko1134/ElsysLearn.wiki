@@ -1,4 +1,4 @@
-**Building and runnig our application**
+**Building and runing our application**
 * [Requirements](https://github.com/kiko1134/ElsysLearn/wiki/How-to-build-and-run-our-application#requirements)
 * [How to ?](https://github.com/kiko1134/ElsysLearn/wiki/How-to-build-and-run-our-application#how-to-)
 
