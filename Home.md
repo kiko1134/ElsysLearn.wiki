@@ -9,7 +9,7 @@
 * It was always useful to have a presentation to help you learn much more easier
 * Learning everything that was taught to us in class wasn't the case
 
-### 2.What it is? How it works?
+### 2. What it is? How it works?
 
 * It's a flask-mongoDB web application
 * It has lesson for students from 8th to 12th grade
