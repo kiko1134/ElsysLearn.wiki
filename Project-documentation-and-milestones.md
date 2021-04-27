@@ -1,13 +1,13 @@
 # Project documentation and milestones:
 ## Used technologies:
-* Flask
-* HTML/CSS
-* MongoDB
-* ReactJS
+* [Flask](https://flask.palletsprojects.com/en/1.1.x/)
+* [HTML/CSS](https://www.w3schools.com/html/html_css.asp)
+* [MongoDB](https://www.mongodb.com/)
+* [ReactJS](https://bg.reactjs.org/)
 
 ## Management:
-* Kanban(For this project we are using the platform Kanbanize)
-* Branching Strategy -> we will use Git Flow
+* [Kanban](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban) (For this project we are using the platform Kanbanize)
+* Branching Strategy -> we will use [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 ## First Milestone:
 
@@ -40,5 +40,5 @@ I – Basic UI and site functionalities
 
 ## Third Milestone:
 1. Send verification email when every user is making their registration
-2. Add Unit Tests
+2. Add [Unit Tests](https://www.guru99.com/unit-testing-guide.html)
 3. Make final test and check our code for problems
