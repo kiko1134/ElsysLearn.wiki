@@ -40,5 +40,5 @@ I – Basic UI and site functionalities
 
 ## Third Milestone:
 1. Send verification email when every user is making their registration
-2. Add [Unit Tests](https://www.guru99.com/unit-testing-guide.html)
+2. Add [Integration Tests](https://www.guru99.com/integration-testing.html)
 3. Make final test and check our code for problems
